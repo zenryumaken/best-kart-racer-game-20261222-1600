@@ -124,6 +124,7 @@ export function useItem(state, kart) {
   if (id === 'bomb') {
     const changed = paintRun(state.road, segIdx + 2, TUNE.bombSegments, kart.id);
     state.fx.push({ kind: 'ring', z: kartZ(state, kart) + 12 * TUNE.segLen, x: kart.x, color: me.color, t: 0, life: 0.9 });
+    state.fx.push({ kind: 'wave', z: kartZ(state, kart) + 12 * TUNE.segLen, x: kart.x, owner: kart.id, t: 0, life: 0.9 });
     for (const other of state.karts) {
       if (!other.active || other.id === kart.id) continue;
       const ahead = other.total - kart.total;
