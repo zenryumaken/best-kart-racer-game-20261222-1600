@@ -32,8 +32,10 @@ straight ahead.
   Plus Quick Race on any track and solo Time Trial. 1/3/5 laps selectable.
 - **Drift with charge boost** (sparks blue → orange), off-road slowdown,
   3-2-1-GO countdown from a painted start grid, checkpoint-gated lap
-  counting, colour waves on lap crossings, confetti, paint spray particles,
-  screen shake, floating event text, and WebAudio synth SFX (engine, items,
+  counting, colour waves on lap crossings (a foam-crested paint front
+  rolling across the road), a broadcast HUD with standings tower and
+  territory minimap, confetti, paint spray particles, screen shake,
+  floating event text, and WebAudio synth SFX (engine, items,
   bombs) with mute. Pseudo-3D segment road renderer on plain canvas 2D —
   no libraries, no network, no external assets; all art is procedural.
 
